@@ -1,0 +1,61 @@
+Teacher_ID,Teacher_Name,Mobile_No,Email,Date_of_Birth,Gender,Address,Department_Subject,Qualification,Experience_Years,Attendance_Percentage,Salary,Bonus,Advance_Payment,Joining_Date,Emergency_Contact_Name,Emergency_Contact_No,Weekly_Teaching_Hours,Retention_Status
+TCH20250001,Arjun Joshi,9820000000,arjun.joshi@school.in,1979-01-02,Male,"Staff Qtrs 0, School Campus",Mathematics,B.Ed,24,69,78052,0,0,2016-09-18,Relative Joshi,,31,Active
+TCH20250002,Vihaan Nair,9820000001,vihaan.nair@school.in,1992-09-09,Male,"Staff Qtrs 1, School Campus",Science,MCA,4,80,41880,5000,0,2016-05-13,Relative Nair,9111100001,21,Resigned
+TCH20250003,Ananya Mishra,9820000002,ananya.mishra@school.in,1989-09-12,Female,"Staff Qtrs 2, School Campus",English,M.Tech,18,99,68132,0,10000,2016-08-22,Relative Mishra,9111100002,32,Active
+TCH20250004,Aditya Mishra,9820000003,aditya.mishra@school.in,1978-12-27,Male,"Staff Qtrs 3, School Campus",Computer,MCA,6,97,46190,5000,0,2018-03-31,Relative Mishra,9111100003,33,Active
+TCH20250005,Anika Yadav,9820000004,anika.yadav@school.in,1990-10-24,Female,"Staff Qtrs 4, School Campus",Social Science,MCA,13,83,59160,5000,0,2015-04-25,Relative Yadav,9111100004,21,Resigned
+TCH20250006,Shaurya Iyer,9820000005,shaurya.iyer@school.in,1971-07-13,Male,"Staff Qtrs 5, School Campus",Commerce,B.Tech,1,89,36755,5000,0,2018-12-23,Relative Iyer,9111100005,16,Resigned
+TCH20250007,Riya Sharma,9820000006,riya.sharma@school.in,1992-07-28,Female,"Staff Qtrs 6, School Campus",Physics,M.Ed,6,96,44930,2000,10000,2020-10-02,Relative Sharma,9111100006,14,Active
+TCH20250008,Sai Choudhury,9820000007,sai.choudhury@school.in,1983-08-04,Male,"Staff Qtrs 7, School Campus",Chemistry,MCA,15,88,61147,0,10000,2019-03-23,Relative Choudhury,9111100007,27,Active
+TCH20250009,Ananya Choudhury,9820000008,ananya.choudhury@school.in,1996-03-21,Female,"Staff Qtrs 8, School Campus",Biology,PhD,19,91,72757,5000,0,2015-07-04,Relative Choudhury,9111100008,12,Active
+TCH20250010,Vivaan Singh,9820000009,vivaan.singh@school.in,1980-05-21,Male,"Staff Qtrs 9, School Campus",Physical Education,M.Tech,16,90,65902,0,0,2016-12-13,Relative Singh,9111100009,35,Resigned
+TCH20250011,Diya Verma,9820000010,diya.verma@school.in,1971-09-06,Female,"Staff Qtrs 10, School Campus",Mathematics,M.Tech,20,83,72051,0,10000,2019-03-14,Relative Verma,,31,Active
+TCH20250012,Sai Singh,9820000011,sai.singh@school.in,1975-12-23,Male,"Staff Qtrs 11, School Campus",Science,B.Tech,23,92,79682,0,0,2017-10-31,Relative Singh,9111100011,27,Resigned
+TCH20250013,Isha Nair,9820000012,isha.nair@school.in,1993-09-16,Female,"Staff Qtrs 12, School Campus",English,M.Tech,24,93,79327,0,0,2021-07-12,Relative Nair,9111100012,12,Active
+TCH20250014,Aarav Patel,9820000013,aarav.patel@school.in,1995-06-29,Male,"Staff Qtrs 13, School Campus",Computer,PhD,1,93,34945,0,0,2017-01-29,Relative Patel,9111100013,33,Resigned
+TCH20250015,Vihaan Gupta,9820000014,vihaan.gupta@school.in,1995-01-23,Male,"Staff Qtrs 14, School Campus",Social Science,M.Tech,17,91,66884,0,0,2019-12-03,Relative Gupta,9111100014,25,Resigned
+TCH20250016,Shaurya Gupta,9820000015,shaurya.gupta@school.in,1975-04-17,Male,"Staff Qtrs 15, School Campus",Commerce,MCA,5,61,44237,0,0,2021-09-29,Relative Gupta,9111100015,29,Active
+TCH20250017,Vihaan Joshi,9820000016,vihaan.joshi@school.in,1973-01-18,Male,"Staff Qtrs 16, School Campus",Physics,M.Tech,9,91,51198,0,0,2015-11-03,Relative Joshi,9111100016,29,Active
+TCH20250018,Pari Verma,9820000017,pari.verma@school.in,1991-02-16,Female,"Staff Qtrs 17, School Campus",Chemistry,M.Sc,18,98,66908,0,0,2018-10-16,Relative Verma,9111100017,25,Active
+TCH20250019,Sai Verma,9820000018,sai.verma@school.in,1984-10-14,Male,"Staff Qtrs 18, School Campus",Biology,M.Tech,5,97,41673,0,0,2020-07-14,Relative Verma,9111100018,14,Active
+TCH20250020,Diya Mehra,9820000019,diya.mehra@school.in,1991-06-24,Female,"Staff Qtrs 19, School Campus",Physical Education,M.Ed,20,97,70660,2000,0,2016-03-02,Relative Mehra,9111100019,13,Resigned
+TCH20250021,Rahul Pillai,9820000020,rahul.pillai@school.in,1980-03-20,Male,"Staff Qtrs 20, School Campus",Mathematics,B.Ed,14,89,61912,0,0,2017-03-14,Relative Pillai,,29,Resigned
+TCH20250022,Ishaan Gupta,9820000021,ishaan.gupta@school.in,1975-08-14,Male,"Staff Qtrs 21, School Campus",Science,MCA,2,92,37171,5000,0,2016-04-18,Relative Gupta,9111100021,26,Active
+TCH20250023,Anika Nair,9820000022,anika.nair@school.in,1980-09-07,Female,"Staff Qtrs 22, School Campus",English,M.Ed,11,81,55576,0,0,2017-07-19,Relative Nair,9111100022,25,Active
+TCH20250024,Amit Mishra,9820000023,amit.mishra@school.in,1975-09-08,Male,"Staff Qtrs 23, School Campus",Computer,MCA,2,81,34627,0,0,2015-06-29,Relative Mishra,9111100023,22,Active
+TCH20250025,Arjun Patel,9820000024,arjun.patel@school.in,1975-06-29,Male,"Staff Qtrs 24, School Campus",Social Science,B.Tech,20,95,73258,0,0,2017-10-21,Relative Patel,9111100024,29,Active
+TCH20250026,Priya Pillai,9820000025,priya.pillai@school.in,1986-06-17,Female,"Staff Qtrs 25, School Campus",Commerce,M.Tech,8,89,49633,2000,0,2020-11-27,Relative Pillai,9111100025,40,Active
+TCH20250027,Priya Singh,9820000026,priya.singh@school.in,1991-10-24,Female,"Staff Qtrs 26, School Campus",Physics,M.Sc,2,93,36839,0,0,2016-07-15,Relative Singh,9111100026,38,Active
+TCH20250028,Priya Nair,9820000027,priya.nair@school.in,1971-08-11,Female,"Staff Qtrs 27, School Campus",Chemistry,M.Ed,4,84,41050,5000,10000,2016-04-12,Relative Nair,9111100027,12,Resigned
+TCH20250029,Arjun Yadav,9820000028,arjun.yadav@school.in,1973-10-16,Male,"Staff Qtrs 28, School Campus",Biology,B.Ed,19,89,71147,2000,10000,2020-07-21,Relative Yadav,9111100028,12,Resigned
+TCH20250030,Sneha Verma,9820000029,sneha.verma@school.in,1978-04-10,Female,"Staff Qtrs 29, School Campus",Physical Education,B.Tech,8,92,47685,5000,0,2022-05-29,Relative Verma,9111100029,21,Active
+TCH20250031,Aavya Choudhury,9820000030,aavya.choudhury@school.in,1971-03-25,Female,"Staff Qtrs 30, School Campus",Mathematics,M.Sc,9,72,52841,5000,10000,2023-03-06,Relative Choudhury,,35,Active
+TCH20250032,Ishaan Iyer,9820000031,ishaan.iyer@school.in,1990-10-17,Male,"Staff Qtrs 31, School Campus",Science,MCA,24,97,80354,2000,0,2019-04-11,Relative Iyer,9111100031,26,Active
+TCH20250033,Aarav Yadav,9820000032,aarav.yadav@school.in,1981-03-18,Male,"Staff Qtrs 32, School Campus",English,M.Tech,22,82,76247,2000,0,2021-05-28,Relative Yadav,9111100032,24,Active
+TCH20250034,Anika Yadav,9820000033,anika.yadav@school.in,1997-04-10,Female,"Staff Qtrs 33, School Campus",Computer,B.Ed,22,100,76052,0,0,2021-05-17,Relative Yadav,9111100033,33,Active
+TCH20250035,Ananya Das,9820000034,ananya.das@school.in,1970-05-26,Female,"Staff Qtrs 34, School Campus",Social Science,MCA,15,94,60141,0,0,2020-05-20,Relative Das,9111100034,32,Active
+TCH20250036,Aavya Gupta,9820000035,aavya.gupta@school.in,1984-02-02,Female,"Staff Qtrs 35, School Campus",Commerce,B.Ed,9,97,52999,5000,0,2017-11-22,Relative Gupta,9111100035,36,Active
+TCH20250037,Sneha Patel,9820000036,sneha.patel@school.in,1972-03-23,Female,"Staff Qtrs 36, School Campus",Physics,M.Ed,8,84,47429,0,0,2017-01-24,Relative Patel,9111100036,33,Resigned
+TCH20250038,Aavya Mishra,9820000037,aavya.mishra@school.in,1970-09-22,Female,"Staff Qtrs 37, School Campus",Chemistry,B.Tech,2,88,36122,2000,0,2021-09-25,Relative Mishra,9111100037,19,Active
+TCH20250039,Vivaan Das,9820000038,vivaan.das@school.in,1980-08-18,Male,"Staff Qtrs 38, School Campus",Biology,M.Ed,4,82,42186,2000,0,2022-08-21,Relative Das,9111100038,25,Active
+TCH20250040,Riya Patel,9820000039,riya.patel@school.in,1986-02-28,Female,"Staff Qtrs 39, School Campus",Physical Education,M.Sc,1,99,34675,5000,0,2020-04-11,Relative Patel,9111100039,21,Active
+TCH20250041,Sai Verma,9820000040,sai.verma@school.in,1971-02-23,Male,"Staff Qtrs 40, School Campus",Mathematics,B.Ed,10,98,51229,0,0,2020-09-23,Relative Verma,,34,Active
+TCH20250042,Reyansh Verma,9820000041,reyansh.verma@school.in,1973-07-09,Male,"Staff Qtrs 41, School Campus",Science,B.Ed,22,92,75229,0,10000,2021-01-16,Relative Verma,9111100041,35,Active
+TCH20250043,Shaurya Gupta,9820000042,shaurya.gupta@school.in,1989-10-13,Male,"Staff Qtrs 42, School Campus",English,M.Sc,22,96,78296,2000,0,2021-06-14,Relative Gupta,9111100042,21,Active
+TCH20250044,Isha Pillai,9820000043,isha.pillai@school.in,1975-03-06,Female,"Staff Qtrs 43, School Campus",Computer,B.Tech,8,90,49734,0,10000,2019-08-07,Relative Pillai,9111100043,23,Active
+TCH20250045,Kavya Gupta,9820000044,kavya.gupta@school.in,1980-05-02,Female,"Staff Qtrs 44, School Campus",Social Science,MCA,12,99,57966,5000,0,2021-05-21,Relative Gupta,9111100044,38,Active
+TCH20250046,Sanjay Mehra,9820000045,sanjay.mehra@school.in,1981-09-04,Male,"Staff Qtrs 45, School Campus",Commerce,M.Tech,22,69,78790,2000,0,2018-07-09,Relative Mehra,9111100045,15,Active
+TCH20250047,Pari Patel,9820000046,pari.patel@school.in,1978-11-20,Female,"Staff Qtrs 46, School Campus",Physics,M.Ed,19,100,72048,5000,0,2016-11-14,Relative Patel,9111100046,15,Resigned
+TCH20250048,Kavya Gupta,9820000047,kavya.gupta@school.in,1971-07-13,Female,"Staff Qtrs 47, School Campus",Chemistry,M.Tech,24,84,78827,5000,0,2022-09-27,Relative Gupta,9111100047,17,Active
+TCH20250049,Ishaan Iyer,9820000048,ishaan.iyer@school.in,1988-01-18,Male,"Staff Qtrs 48, School Campus",Biology,B.Tech,14,84,60902,0,0,2016-05-02,Relative Iyer,9111100048,22,Active
+TCH20250050,Amit Verma,9820000049,amit.verma@school.in,1988-05-05,Male,"Staff Qtrs 49, School Campus",Physical Education,B.Tech,3,94,38907,5000,10000,2018-03-30,Relative Verma,9111100049,36,Resigned
+TCH20250051,Amit Reddy,9820000050,amit.reddy@school.in,1973-10-04,Male,"Staff Qtrs 50, School Campus",Mathematics,M.Ed,24,96,82829,0,0,2022-07-23,Relative Reddy,,32,Resigned
+TCH20250052,Anika Das,9820000051,anika.das@school.in,1982-07-13,Female,"Staff Qtrs 51, School Campus",Science,M.Tech,6,98,46167,0,0,2018-05-02,Relative Das,9111100051,27,Active
+TCH20250053,Shaurya Mehra,9820000052,shaurya.mehra@school.in,1984-04-16,Male,"Staff Qtrs 52, School Campus",English,M.Tech,10,92,52644,0,0,2015-06-21,Relative Mehra,9111100052,38,Active
+TCH20250054,Kavya Yadav,9820000053,kavya.yadav@school.in,1985-07-31,Female,"Staff Qtrs 53, School Campus",Computer,M.Sc,19,83,70575,0,0,2018-03-25,Relative Yadav,9111100053,20,Resigned
+TCH20250055,Isha Reddy,9820000054,isha.reddy@school.in,1974-10-05,Female,"Staff Qtrs 54, School Campus",Social Science,M.Ed,10,99,52125,2000,0,2016-01-29,Relative Reddy,9111100054,18,Active
+TCH20250056,Shaurya Verma,9820000055,shaurya.verma@school.in,1970-04-20,Male,"Staff Qtrs 55, School Campus",Commerce,MCA,18,86,70406,0,0,2017-04-12,Relative Verma,9111100055,21,Resigned
+TCH20250057,Kavya Patel,9820000056,kavya.patel@school.in,1975-05-20,Female,"Staff Qtrs 56, School Campus",Physics,MCA,15,83,62416,5000,10000,2017-12-13,Relative Patel,9111100056,14,Active
+TCH20250058,Priya Singh,9820000057,priya.singh@school.in,1973-05-03,Female,"Staff Qtrs 57, School Campus",Chemistry,M.Sc,12,87,54647,0,0,2018-02-04,Relative Singh,9111100057,26,Active
+TCH20250059,Aavya Mehra,9820000058,aavya.mehra@school.in,1978-07-17,Female,"Staff Qtrs 58, School Campus",Biology,M.Tech,4,90,42270,0,0,2017-10-04,Relative Mehra,9111100058,16,Resigned
+TCH20250060,Rahul Nair,9820000059,rahul.nair@school.in,1991-09-26,Male,"Staff Qtrs 59, School Campus",Physical Education,M.Tech,9,84,51851,0,10000,2018-03-03,Relative Nair,9111100059,16,Active
