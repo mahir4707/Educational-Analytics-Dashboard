@@ -30,6 +30,36 @@ Both dashboards are designed to provide quick insights using interactive filters
 
 ---
 
+# 📂 Project Structure
+
+```text
+Educational-Analytics-Dashboard/
+│
+├── 📄 README.md
+│
+├── 📁 Assets/
+│   ├── 🖼️ background image.png
+│   └── 🖼️ homepage background.png
+│
+├── 📁 Dashboard/
+│   └── 📊 project_dashboard.pbix
+│
+├── 📁 Dataset/
+│   ├── 📄 Student_Physical_Register_Attendance.csv
+│   ├── 📄 Students_Master_Table.csv
+│   ├── 📄 Teacher_Physical_Register_Attendance.csv
+│   └── 📄 Teachers_Master_Table.csv
+│
+├── 📁 Documentation/
+│   └── 📑 final project ppt.pptx
+│
+└── 📁 Images/
+    ├── 🖼️ Data Model.png
+    ├── 🖼️ Homepage.png
+    ├── 🖼️ Student Dashboard.png
+    └── 🖼️ Teacher Dashboard.png
+```
+
 # 📊 Dashboard Preview
 
 ## 🏠 Home Page
